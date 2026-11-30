@@ -1,0 +1,270 @@
+<layout>
+	<module border="0">modules/header.swf</module>
+	<module border="0">modules/caf.swf</module>
+	<config>
+		<scenes>
+			<scene1>modules/scene1.swf</scene1>
+			<scene2>modules/scene2.swf</scene2>
+			<scene3>modules/scene3.swf</scene3>
+			<scene4>modules/scene4.swf</scene4>
+			<scene5>modules/scene5.swf</scene5>
+			<scene6>modules/scene6.swf</scene6>
+			<scene7>modules/scene7.swf</scene7>
+		</scenes>
+		<sfx>assets/audio/cafaudio.swf</sfx>
+		<ambiance>assets/audio/cafambiance.swf</ambiance>
+		<script>
+			<step scene="1">Fairy Talents</step>
+			<step scene="2" tab="1">Size</step>
+			<step scene="2" tab="2">Face</step>
+			<step scene="2" tab="3">Hairstyle</step>
+			<step scene="2" tab="4">Wings Style</step>
+			<step scene="3" tab="1">Choose a Top</step>
+			<step scene="3" tab="2">Choose a Bottom</step>
+			<step scene="3" tab="3">Choose a Sash</step>
+			<step scene="3" tab="4">Choose a Barrette</step>
+			<step scene="3" tab="5">Choose a Necklace</step>
+			<step scene="3" tab="6">Choose a Bracelet</step>
+			<step scene="3" tab="7">Choose an Anklet</step>
+			<step scene="3" tab="8">Choose Shoes</step>
+			<step scene="4">Name Your Fairy</step>
+			<step scene="5">Pose Your Fairy</step>
+			<step scene="6">Print Your Fairy</step>
+			<step scene="7">Visit Pixie Hollow</step>
+		</script>
+		<defaults>
+			<proportions>107 92 95</proportions>
+			<rotation id="Head">0</rotation>
+			<rotation id="UpArmRight">25</rotation>
+			<rotation id="LowArmRight">0</rotation>
+			<rotation id="UpArmLeft">-16</rotation>
+			<rotation id="LowArmLeft">-15</rotation>
+			<rotation id="UpLegRight">0</rotation>
+			<rotation id="LowLegRight">27.6</rotation>
+			<rotation id="UpLegLeft">6.1</rotation>
+			<rotation id="LowLegLeft">0</rotation>
+		</defaults>
+		<Animal>
+			<Skin>230 165 115</Skin>
+			<Eyes>194 120 60</Eyes>
+			<Hair>139 93 73</Hair>
+			<CAF_HeadItem>204 214 255</CAF_HeadItem>
+			<CAF_Necklace>204 214 255</CAF_Necklace>
+			<CAF_Shirt>255 124 72</CAF_Shirt>
+			<CAF_Belt>204 214 255</CAF_Belt>
+			<CAF_Skirt>240 106 52</CAF_Skirt>
+			<CAF_WristItem>204 214 255</CAF_WristItem>
+			<CAF_AnkleItem>204 214 255</CAF_AnkleItem>
+			<CAF_Shoes>240 106 52</CAF_Shoes>
+		</Animal>
+		<Garden>
+			<Skin>226 159 105</Skin>
+			<Eyes>129 199 112</Eyes>
+			<Hair>187 64 43</Hair>
+			<CAF_HeadItem>204 214 255</CAF_HeadItem>
+			<CAF_Necklace>204 214 255</CAF_Necklace>
+			<CAF_Shirt>218 100 139</CAF_Shirt>
+			<CAF_Belt>204 214 255</CAF_Belt>
+			<CAF_Skirt>201 79 119</CAF_Skirt>
+			<CAF_WristItem>204 214 255</CAF_WristItem>
+			<CAF_AnkleItem>204 214 255</CAF_AnkleItem>
+			<CAF_Shoes>201 79 119</CAF_Shoes>
+		</Garden>
+		<Light>
+			<Skin>149 109 76</Skin>
+			<Eyes>144 116 85</Eyes>
+			<Hair>65 48 36</Hair>
+			<CAF_HeadItem>204 214 255</CAF_HeadItem>
+			<CAF_Necklace>204 214 255</CAF_Necklace>
+			<CAF_Shirt>255 176 27</CAF_Shirt>
+			<CAF_Belt>204 214 255</CAF_Belt>
+			<CAF_Skirt>239 139 10</CAF_Skirt>
+			<CAF_WristItem>204 214 255</CAF_WristItem>
+			<CAF_AnkleItem>204 214 255</CAF_AnkleItem>
+			<CAF_Shoes>239 139 10</CAF_Shoes>
+		</Light>
+		<Water>
+			<Skin>229 181 143</Skin>
+			<Eyes>170 210 255</Eyes>
+			<Hair>58 55 88</Hair>
+			<CAF_HeadItem>204 214 255</CAF_HeadItem>
+			<CAF_Necklace>204 214 255</CAF_Necklace>
+			<CAF_Shirt>135 195 241</CAF_Shirt>
+			<CAF_Belt>204 214 255</CAF_Belt>
+			<CAF_Skirt>112 176 226</CAF_Skirt>
+			<CAF_WristItem>204 214 255</CAF_WristItem>
+			<CAF_AnkleItem>204 214 255</CAF_AnkleItem>
+			<CAF_Shoes>112 176 226</CAF_Shoes>
+		</Water>
+		<icons>
+			<face1>assets/icons/first_face1.swf</face1>
+			<face2>assets/icons/first_face2.swf</face2>
+			<face3>assets/icons/first_face3.swf</face3>
+			<face4>assets/icons/first_face4.swf</face4>
+			<face5>assets/icons/first_face5.swf</face5>
+			<face6>assets/icons/first_face6.swf</face6>
+			<face7>assets/icons/first_face7.swf</face7>
+			<face8>assets/icons/first_face8.swf</face8>
+			<face9>assets/icons/first_face9.swf</face9>
+			<face10>assets/icons/first_face10.swf</face10>
+			<face11>assets/icons/first_face11.swf</face11>
+			<face12>assets/icons/first_face12.swf</face12>
+			<face13>assets/icons/first_face13.swf</face13>
+			<face14>assets/icons/first_face14.swf</face14>
+			<face15>assets/icons/first_face15.swf</face15>
+			<face16>assets/icons/first_face16.swf</face16>
+			<face17>assets/icons/first_face17.swf</face17>
+			<face18>assets/icons/first_face18.swf</face18>
+			<face19>assets/icons/first_face19.swf</face19>
+			<hairfront1>assets/icons/first_hairfront1.swf</hairfront1>
+			<hairfront2>assets/icons/first_hairfront2.swf</hairfront2>
+			<hairfront3>assets/icons/first_hairfront3.swf</hairfront3>
+			<hairfront4>assets/icons/first_hairfront4.swf</hairfront4>
+			<hairfront5>assets/icons/first_hairfront5.swf</hairfront5>
+			<hairfront6>assets/icons/first_hairfront6.swf</hairfront6>
+			<hairfront7>assets/icons/first_hairfront7.swf</hairfront7>
+			<hairfront8>assets/icons/first_hairfront8.swf</hairfront8>
+			<hairfront9>assets/icons/first_hairfront9.swf</hairfront9>
+			<hairfront10>assets/icons/first_hairfront10.swf</hairfront10>
+			<hairfront11>assets/icons/first_hairfront11.swf</hairfront11>
+			<hairfront12>assets/icons/first_hairfront12.swf</hairfront12>
+			<hairfront13>assets/icons/first_hairfront13.swf</hairfront13>
+			<hairfront14>assets/icons/first_hairfront14.swf</hairfront14>
+			<hairfront15>assets/icons/first_hairfront15.swf</hairfront15>
+			<hairfront16>assets/icons/first_hairfront16.swf</hairfront16>
+			<hairfront17>assets/icons/first_hairfront17.swf</hairfront17>
+			<hairfront18>assets/icons/first_hairfront18.swf</hairfront18>
+			<hairfront19>assets/icons/first_hairfront19.swf</hairfront19>
+			<hairback1>assets/icons/first_hairback1.swf</hairback1>
+			<hairback2>assets/icons/first_hairback2.swf</hairback2>
+			<hairback3>assets/icons/first_hairback3.swf</hairback3>
+			<hairback4>assets/icons/first_hairback4.swf</hairback4>
+			<hairback5>assets/icons/first_hairback5.swf</hairback5>
+			<hairback6>assets/icons/first_hairback6.swf</hairback6>
+			<hairback7>assets/icons/first_hairback7.swf</hairback7>
+			<hairback8>assets/icons/first_hairback8.swf</hairback8>
+			<hairback9>assets/icons/first_hairback9.swf</hairback9>
+			<hairback10>assets/icons/first_hairback10.swf</hairback10>
+			<hairback11>assets/icons/first_hairback11.swf</hairback11>
+			<hairback12>assets/icons/first_hairback12.swf</hairback12>
+			<hairback13>assets/icons/first_hairback13.swf</hairback13>
+			<hairback14>assets/icons/first_hairback14.swf</hairback14>
+			<hairback15>assets/icons/first_hairback15.swf</hairback15>
+			<hairback16>assets/icons/first_hairback16.swf</hairback16>
+			<hairback17>assets/icons/first_hairback17.swf</hairback17>
+			<hairback18>assets/icons/first_hairback18.swf</hairback18>
+			<hairback19>assets/icons/first_hairback19.swf</hairback19>
+			<hairback20>assets/icons/first_hairback20.swf</hairback20>
+			<hairback21>assets/icons/noneitem.swf</hairback21>
+			<wings1>assets/icons/first_wings1_2.swf</wings1>
+			<wings2>assets/icons/first_wings2_2.swf</wings2>
+			<wings3>assets/icons/first_wings3_2.swf</wings3>
+			<wings4>assets/icons/first_wings4_2.swf</wings4>
+			<wings5>assets/icons/first_wings5_2.swf</wings5>
+			<wings6>assets/icons/first_wings6_2.swf</wings6>
+		</icons>
+	</config>
+	<copy>
+		<exit>Are you sure you want to exit?</exit>
+		<exityes>Yes</exityes>
+		<exitno>No</exitno>
+		<meetmore>Meet many other Fairy Friends today at</meetmore>
+		<meetlink>www.DisneyFairies.com</meetlink>
+		<beginlabel>Start</beginlabel>
+		<scenenext>Next</scenenext>
+		<sceneback>Back</sceneback>
+		<next>Next</next>
+		<okay>Okay</okay>
+		<Greeting1>Hi there!  I'm Tinker Bell.  Are you ready to create your very own Fairy?//Great!  First you’ll need to pick your Fairy’s talent – something she’s good at.  Pick any talent you like!</Greeting1>
+		<Greeting2>This is where you decide what your Fairy will look like.  Don't forget to fix her hair!##Fairy Fact - A Fairy's glow changes color and intensity with her mood.</Greeting2>
+		<Greeting3>What will your fairy wear?  There are lots of choices.  And don't forget to accessorize!##Fairy Fact - All Fairy clothes are organic. Flowers, silkworm thread, and dandelion fluff are all popular materials.</Greeting3>
+		<Greeting4>It's time to name your fairy!  Pick a first name, a last name, or both.  Try 'Random' for new ideas!##Fairy Fact - “Fly with you” is a common and polite fairy saying.</Greeting4>
+		<Greeting5>Almost done!  Now it's time to pose your fairy.  You can have her stand the way you like!##Fairy Fact - Fairies can be vain, and enjoy looking in the mirror.</Greeting5>
+		<GreetingConfirm>Okay</GreetingConfirm>
+		<TinkHelp1>All the talents are good ones.%0A%0APick the one you like best!//Fairy Facts: Light-Talent Fairies%0A%0A-These Fairies can project beams of light in any direction.%0A%0A-These Fairies are good friends with glowworms and fireflies.//Fairy Facts: Garden-Talent Fairies%0A%0A-These Fairies instinctively know what a plant needs in order to blossom and grow.%0A%0A-These Fairies sometimes train animals and insects to help them.//Fairy Facts: Water-Talent Fairies%0A%0A-These Fairies make canoes out of birch-bark and leaves.%0A%0A-These fairies can boil or freeze water with just a sprinkle of pixie dust.//Fairy Facts: Animal-Talent Fairies%0A%0A-These Fairies are great at tracking and are often called upon to help find lost Fairies.%0A%0A-These Fairies can sense an animal’s thoughts and emotions.</TinkHelp1>
+		<TinkHelp2>Change your Fairy's face, hair, and wings.</TinkHelp2>
+		<TinkHelp3>Choose a top, a skirt, shoes, and all kinds of jewelry!  Try all the colors, too!</TinkHelp3>
+		<TinkHelp4>Pick the name parts that you like.  Try 'First Only' if you want a short name.  Try 'Random' if you are looking for ideas!</TinkHelp4>
+		<TinkHelp5>Pose your Fairy and have her stand any way you like.  Give it a try!</TinkHelp5>
+		<TinkHelp6>Go back to make changes, or go ahead and create her new home.</TinkHelp6>
+		<tinkHelp7>At PixieHollow you can save your fairy and give her a home!</tinkHelp7>
+		<AnimalHeading>Animal-Talent Fairy</AnimalHeading>
+		<LightHeading>Light-Talent Fairy</LightHeading>
+		<GardenHeading>Garden-Talent Fairy</GardenHeading>
+		<WaterHeading>Water-Talent Fairy</WaterHeading>
+		<AnimalDescription>Animal-talent fairies have the unique ability to speak with any animal, whether it be Raccoon, Bird or Squirrel.  They are very sensitive and can “read” an animal’s thoughts or emotions.</AnimalDescription>
+		<LightDescription>Light-talent fairies are responsible for keeping Pixie Hollow aglow once the sun sets, and train fireflies and glowworms to work as torches and lanterns.  Light-talent Fairies also love to make rainbows in the day.</LightDescription>
+		<GardenDescription>Garden-talent fairies have a special relationship with all things that grow.  They can sense what a plant needs and have an intuitive understanding of how to help them blossom and grow.</GardenDescription>
+		<WaterDescription>Water-talent fairies can manipulate water in astonishing ways.  They can mold it like clay, make it freeze or boil, or create waves in puddles and ponds with just a flick of pixie dust.</WaterDescription>
+		<LightButton>Light</LightButton>
+		<AnimalButton>Animal</AnimalButton>
+		<GardenButton>Garden</GardenButton>
+		<WaterButton>Water</WaterButton>
+		<BodyTabLabel>Size</BodyTabLabel>
+		<FaceTabLabel>Face</FaceTabLabel>
+		<HairTabLabel>Hair</HairTabLabel>
+		<WingsTabLabel>Wings</WingsTabLabel>
+		<HeightSliderLabel>Proportions</HeightSliderLabel>
+		<rulercaption>Fairies are approximately 5 inches tall.</rulercaption>
+		<rulerbottomlabel>4 1/2"</rulerbottomlabel>
+		<rulermidlabel>5"</rulermidlabel>
+		<rulertoplabel>5 1/2"</rulertoplabel>
+		<BodySliderLabel>Size</BodySliderLabel>
+		<ShortCaption>Short</ShortCaption>
+		<ShorterCaption>Shorter</ShorterCaption>
+		<LittleCaption>Little</LittleCaption>
+		<LittlerCaption>Littler</LittlerCaption>
+		<FaceSelectorLabel>Face</FaceSelectorLabel>
+		<SkinPickerLabel>Skin Color</SkinPickerLabel>
+		<EyePickerLabel>Eye Color</EyePickerLabel>
+		<HairFrontSelectorLabel>Hair Front</HairFrontSelectorLabel>
+		<HairBackSelectorLabel>Hair Back</HairBackSelectorLabel>
+		<HairPickerLabel>Hair Color</HairPickerLabel>
+		<WingSelectorLabel>Wings</WingSelectorLabel>
+		<TopTabLabel>Top</TopTabLabel>
+		<SkirtTabLabel>Bottom</SkirtTabLabel>
+		<SashTabLabel>Sash</SashTabLabel>
+		<HeadPieceTabLabel>Barrette</HeadPieceTabLabel>
+		<NecklaceTabLabel>Necklace</NecklaceTabLabel>
+		<BraceletTabLabel>Bracelet</BraceletTabLabel>
+		<AnkletTabLabel>Anklet</AnkletTabLabel>
+		<ShoeTabLabel>Shoes</ShoeTabLabel>
+		<TopSelectorLabel>Tops</TopSelectorLabel>
+		<SkirtSelectorLabel>Bottoms</SkirtSelectorLabel>
+		<SashSelectorLabel>Sashes</SashSelectorLabel>
+		<HeadPieceSelectorLabel>Barrettes</HeadPieceSelectorLabel>
+		<NecklaceSelectorLabel>Necklaces</NecklaceSelectorLabel>
+		<BraceletSelectorLabel>Bracelets</BraceletSelectorLabel>
+		<AnkletSelectorLabel>Anklets</AnkletSelectorLabel>
+		<ShoeSelectorLabel>Shoes</ShoeSelectorLabel>
+		<TopPickerLabel>Color</TopPickerLabel>
+		<SkirtPickerLabel>Color</SkirtPickerLabel>
+		<SashPickerLabel>Color</SashPickerLabel>
+		<HeadPiecePickerLabel>Color</HeadPiecePickerLabel>
+		<NecklacePickerLabel>Color</NecklacePickerLabel>
+		<BraceletPickerLabel>Color</BraceletPickerLabel>
+		<AnkletPickerLabel>Color</AnkletPickerLabel>
+		<ShoePickerLabel>Color</ShoePickerLabel>
+		<FirstToggleLabel>First Name</FirstToggleLabel>
+		<LastToggleLabel>Last Name</LastToggleLabel>
+		<RandomLabel>Random</RandomLabel>
+		<LeftLabel>Her Left Side</LeftLabel>
+		<RightLabel>Her Right Side</RightLabel>
+		<Slider0Label>Head</Slider0Label>
+		<Slider1aLabel>Arm</Slider1aLabel>
+		<Slider1bLabel>Arm</Slider1bLabel>
+		<Slider2aLabel>Elbow</Slider2aLabel>
+		<Slider2bLabel>Elbow</Slider2bLabel>
+		<Slider3aLabel>Leg</Slider3aLabel>
+		<Slider3bLabel>Leg</Slider3bLabel>
+		<Slider4aLabel>Knee</Slider4aLabel>
+		<Slider4bLabel>Knee</Slider4bLabel>
+		<PrintCaption>Print</PrintCaption>
+		<SaveCaption>Save</SaveCaption>
+		<NowPresenting>Presenting</NowPresenting>
+		<TalentSuffix> Talent Fairy</TalentSuffix>
+		<printing>Now Printing...</printing>
+		<saving>Working on it!  Just a minute...</saving>
+		<saved>All finished!</saved>
+	</copy>
+</layout>

@@ -1,0 +1,36 @@
+<globals>
+	<copy>
+		<subnav_confirm>Are you sure you want to exit without saving?</subnav_confirm>
+		<subnav_yes>Yes</subnav_yes>
+		<subnav_no>No</subnav_no>
+		<login_text>Log In</login_text>
+		<logout_text>Log Out</logout_text>
+		<sound_on>On</sound_on>
+		<sound_off>Off</sound_off>
+		<welcome_guest_text>Welcome Guest!</welcome_guest_text>
+		<quit>Quit</quit>
+		<wanttoleave>Are you sure you want to quit?</wanttoleave>
+		<leaveyes>Yes</leaveyes>
+		<leaveno>No</leaveno>
+	</copy>
+	<util>
+		<subnav_sfx>assets/audio/xyloaudio.swf</subnav_sfx>
+		<pixiehollow>http://www.disneyfairies.com/pixiehollow/</pixiehollow>
+		<manager>http://disney.go.com/fairies/myfairy/manager.html</manager>
+		<login>https://spapps.go.com/fairies/register/login?appRedirect=registration</login>
+		<register_url>https://spapps.go.com/fairies/register/register</register_url>
+		<login_url>https://spapps.go.com/fairies/register/login?appRedirect=registration</login_url>
+		<logout_url>https://register.go.com/go/logout?appRedirect=http://disney.go.com/fairies</logout_url>
+		<post_url>http://www.disneyfairies.com/pixiehollow/</post_url>
+		<bounds_head>-10 15</bounds_head>
+		<bounds_armright>75 25</bounds_armright>
+		<bounds_armleft>-15 -110</bounds_armleft>
+		<bounds_elbowright>0 -52</bounds_elbowright>
+		<bounds_elbowleft>0 -90</bounds_elbowleft>
+		<bounds_legright>0 -15</bounds_legright>
+		<bounds_legleft>15 0</bounds_legleft>
+		<bounds_kneeright>90 0</bounds_kneeright>
+		<bounds_kneeleft>70 0</bounds_kneeleft>
+		<meetlink>http://www.disneyfairies.com</meetlink>
+	</util>
+</globals>
